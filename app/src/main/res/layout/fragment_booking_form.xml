@@ -192,6 +192,93 @@
                     app:tint="@color/dark_blue" />
             </FrameLayout>
 
+            <!-- Row for Date and Time Pickers -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <!-- Preferred Date Field -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.04"
+                        android:text="@string/label_date"
+                        android:textColor="@color/text_label"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:background="@drawable/bg_input_field"
+                        android:clickable="true"
+                        android:drawableEnd="@drawable/ic_calendar"
+                        android:drawableTint="@color/dark_blue"
+                        android:focusable="false"
+                        android:hint="@string/hint_date"
+                        android:inputType="none"
+                        android:paddingStart="14dp"
+                        android:paddingTop="14dp"
+                        android:paddingEnd="14dp"
+                        android:paddingBottom="14dp"
+                        android:textColor="@color/text_header"
+                        android:textColorHint="@color/text_secondary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Preferred Time Field -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.04"
+                        android:text="@string/label_time"
+                        android:textColor="@color/text_label"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etTime"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:background="@drawable/bg_input_field"
+                        android:clickable="true"
+                        android:drawableEnd="@drawable/ic_clock"
+                        android:drawableTint="@color/dark_blue"
+                        android:focusable="false"
+                        android:hint="@string/hint_time"
+                        android:inputType="none"
+                        android:paddingStart="14dp"
+                        android:paddingTop="14dp"
+                        android:paddingEnd="14dp"
+                        android:paddingBottom="14dp"
+                        android:textColor="@color/text_header"
+                        android:textColorHint="@color/text_secondary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
             <!-- Field 5: Issue Description -->
             <TextView
                 android:layout_width="wrap_content"
@@ -221,15 +308,6 @@
                 android:textColorHint="@color/text_secondary"
                 android:textSize="15sp"
                 android:textStyle="bold" />
-
-            <!-- Footer Note -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:text="@string/footer_note"
-                android:textColor="@color/text_secondary"
-                android:textSize="13sp" />
 
             <!-- Submit Button -->
             <com.google.android.material.button.MaterialButton

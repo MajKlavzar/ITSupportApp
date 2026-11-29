@@ -1,36 +1,46 @@
 <resources>
-    <string name="app_name">IT servces</string>
-    <string name="header_title">IT support</string>
-    <string name="select_device_title">Select Device</string>
-    <string name="select_device_subtitle">Witch device needs to be serviced?</string>
+    <string name="app_name">IT Services</string>
+    <string name="header_title">My IT Support</string>
+    <string name="select_device_title">Select a Device</string>
+    <string name="select_device_subtitle">Which device needs to be serviced?</string>
 
     <string name="device_computer_title">Computer</string>
-    <string name="device_computer_desc">Diagnostics, repair ect.</string>
+    <string name="device_computer_desc">Diagnostics, repair, or upgrade</string>
     <string name="device_phone_title">Phone</string>
-    <string name="device_phone_desc">Diagnostics, resolving an issue ect.</string>
+    <string name="device_phone_desc">Inspection and troubleshooting</string>
     <string name="device_printer_title">Printer</string>
-    <string name="device_printer_desc">Help with printing and maintenance.</string>
+    <string name="device_printer_desc">Help with printing and maintenance</string>
 
-    <string name="info_box_title">How to book a service</string>
-    <string name="info_box_desc">Select the device, fill in the form and confirm.</string>
+    <string name="info_box_title">How does reservation work?</string>
+    <string name="info_box_desc">Select a device, fill out the form, and confirm your request.</string>
 
     <string name="booking_title_format">Reservation • %1$s</string>
-    <string name="contact_info_title">Contact information</string>
-    <string name="contact_info_subtitle">Enter data and reserve a date.</string>
+    <string name="contact_info_title">Contact Information</string>
+    <string name="contact_info_subtitle">Enter your details to schedule an appointment.</string>
 
-    <string name="label_name">Name and Surname</string>
-    <string name="label_email">Email</string>
-    <string name="label_phone">Phone Number</string>
-    <string name="label_service_type">Type of service</string>
-    <string name="label_issue_description">Description</string>
+    <string name="label_name">FULL NAME</string>
+    <string name="label_email">EMAIL ADDRESS</string>
+    <string name="label_phone">PHONE NUMBER</string>
+    <string name="label_service_type">SERVICE TYPE</string>
+    <string name="label_date">PREFERRED DATE</string>
+    <string name="label_time">PREFERRED TIME</string>
+    <string name="label_issue_description">ISSUE DESCRIPTION</string>
 
-    <string name="hint_name">Example name</string>
+    <string name="hint_name">Example Name</string>
     <string name="hint_email">example@gmail.com</string>
     <string name="hint_phone">031 555 123</string>
-    <string name="hint_description">...</string>
+    <string name="hint_date">Select Date</string>
+    <string name="hint_time">Select Time</string>
+    <string name="hint_description">Computer shuts down a few minutes after startup.</string>
 
-    <string name="footer_note">Continue: date and way of contact.</string>
-    <string name="button_submit">Confirm reservation.</string>
-    <string name="booking_success">Request sent successfully.</string>
+    <string name="button_submit">Confirm Reservation</string>
+    <string name="booking_success">Reservation request sent successfully!</string>
     <string name="back">Back</string>
+
+    <!-- Confirmation Dialog -->
+    <string name="dialog_confirm_title">Confirm Reservation</string>
+    <string name="dialog_confirm_message">Device: %1$s\nName: %2$s\nService: %3$s\nDate &amp; Time: %4$s at %5$s\n\nDo you want to submit this request?</string>
+    <string name="dialog_confirm_positive">Confirm Request</string>
+    <string name="dialog_confirm_negative">Cancel</string>
+    <string name="error_select_date_time">Please select a date and time before submitting.</string>
 </resources>
