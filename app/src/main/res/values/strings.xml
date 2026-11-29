@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Moj IT servis</string>
+    <string name="header_title">Moj IT servis</string>
+    <string name="select_device_title">Izberite napravo</string>
+    <string name="select_device_subtitle">Za katero napravo potrebujete servis?</string>
+
+    <string name="device_computer_title">Računalnik</string>
+    <string name="device_computer_desc">Diagnostika, popravilo ali nadgradnja</string>
+    <string name="device_phone_title">Telefon</string>
+    <string name="device_phone_desc">Pregled in odprava napak</string>
+    <string name="device_printer_title">Tiskalnik</string>
+    <string name="device_printer_desc">Pomoč pri tiskanju in vzdrževanju</string>
+
+    <string name="info_box_title">Kako poteka rezervacija?</string>
+    <string name="info_box_desc">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+
+    <string name="booking_title_format">Rezervacija • %1$s</string>
+    <string name="contact_info_title">Kontaktni podatki</string>
+    <string name="contact_info_subtitle">Vnesite podatke za rezervacijo termina.</string>
+
+    <string name="label_name">IME IN PRIIMEK</string>
+    <string name="label_email">E-POŠTNI NASLOV</string>
+    <string name="label_phone">TELEFON</string>
+    <string name="label_service_type">VRSTA POSEGA</string>
+    <string name="label_issue_description">OPIS TEŽAVE</string>
+
+    <string name="hint_name">Ana Novak</string>
+    <string name="hint_email">ana.novak@example.si</string>
+    <string name="hint_phone">031 555 123</string>
+    <string name="hint_description">Računalnik se ob zagonu po nekaj minutah izklopi.</string>
+
+    <string name="footer_note">Nadaljujte spodaj: termin in način kontakta.</string>
+    <string name="button_submit">Potrdi rezervacijo</string>
+    <string name="booking_success">Zahtevek za rezervacijo je bil uspešno poslan!</string>
+    <string name="back">Nazaj</string>
+</resources>

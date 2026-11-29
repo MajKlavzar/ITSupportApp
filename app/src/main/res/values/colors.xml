@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_blue">#123456</color>
+    <color name="app_background">#FFFFE3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="icon_box_bg">#EAF2FA</color>
+    <color name="info_box_bg">#EDF4FC</color>
+
+    <color name="text_header">#123456</color>
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_label">#5A6B7C</color>
+
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#E2E8F0</color>
+</resources>
